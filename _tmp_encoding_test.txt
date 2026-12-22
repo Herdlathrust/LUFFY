@@ -1,2 +1,0 @@
-hello 世界 🚀
-line2 with "quotes" and 'apostrophes'
